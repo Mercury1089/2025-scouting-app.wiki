@@ -14,3 +14,9 @@ Commit Type | Prefix | Title | Description
 `chore` | ♻️ Chore | Chores | Other changes that don't modify src or test files
 `revert` | 🗑 Revert |  Reversion | Reverts a previous commit 
 
+### Alternate prefixes
+For non-dev tasks, use any of the following:
+Prefix | Title | Description 
+--- | --- | ---
+🎨 Design | Design | UX and UI tasks, completed in Figma
+🧠 Brainstorm | Research & Brainstorm | Non-development tasks, completed outside of Git
